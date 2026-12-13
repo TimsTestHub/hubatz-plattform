@@ -1,7 +1,9 @@
 # hubatz-plattform
 
 Die Online-Plattform von Hubatz – Basis für Kurse/Coaching und begleitende Inhalte.
-Projektüberblick: `../../CLAUDE.md`. Anforderungen und Ideen: `../../ideation-vault/Produkte/Website - Plattform.md`.
+Projektüberblick: `../../CLAUDE.md`.
+Anforderungen (maßgeblich): `../../ideation-vault/Produkte/hubatz-plattform/Anforderungen.md`.
+Ideen und Inhalte: `../../ideation-vault/Produkte/Website - Plattform.md`.
 
 ## Status
 
