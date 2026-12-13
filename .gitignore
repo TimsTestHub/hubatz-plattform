@@ -1,0 +1,19 @@
+# Geheimnisse
+.env
+.env.*
+!.env.example
+
+# Abhängigkeiten / Builds (wird ergänzt, sobald der Stack feststeht)
+node_modules/
+dist/
+build/
+__pycache__/
+.venv/
+
+# Betriebssystem / Editor
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Claude Code: persönliche Einstellungen
+.claude/settings.local.json
